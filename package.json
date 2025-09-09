@@ -1,0 +1,8 @@
+{
+  "name": "PopovTaskTypescriptMiddleFrontend",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "repository": "https://github.com/RunHurryYou/PopovTaskTypescriptMiddleFrontedCourse-.git",
+  "author": "Yaroslav Popov <y.popov@globexit.ru>",
+  "license": "MIT"
+}
